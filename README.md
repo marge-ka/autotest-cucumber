@@ -112,7 +112,7 @@ mvn test -Dcucumber.filter.tags="@smoke"
 ## Скриншоты падающих тестов
 Selenide автоматически создаёт скриншоты при падении тестов (настроено в Hooks через Configuration.screenshots = true).
 
-По умолчанию скриншоты сохраняются в папку build/reports/tests/ (стандартное поведение Selenide).
+По умолчанию скриншоты сохраняются в папку build/reports/tests/.
 
 
 
